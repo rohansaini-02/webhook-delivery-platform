@@ -1,4 +1,4 @@
-# Webhook Delivery Platform 🚀
+# Webhook Delivery Platform 
 
 A production-grade, resilient webhook ingestion and delivery engine that guarantees reliable event delivery with retries, failure handling, HMAC security, and a real-time mobile admin monitoring app.
 
